@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T16:09:17Z",
-  "as_of_trading_date": "2026-12-14",
+  "generated_at_utc": "2026-12-16T09:56:11Z",
+  "as_of_trading_date": "2026-12-15",
   "benchmark": "SPY",
   "status": "ok",
   "config_hash": "67788161",
@@ -20,21 +20,20 @@
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "rss": 0.1105,
+      "rss": 0.1169,
       "rss_rank": 99,
-      "rss_slope": 0.0017,
-      "rss_persist": 6,
+      "rss_slope": 0.0022,
+      "rss_persist": 7,
       "trend": "positive",
       "breakout": false,
-      "map_50": 66.6667,
+      "map_50": 46.6667,
       "map_200": 46.6667,
-      "map_band": "mid",
+      "map_band": "low",
       "rally_flag": false,
-      "breadth_divergence": false,
+      "breadth_divergence": true,
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0539,
         0.0421,
         0.0556,
         0.053,
@@ -53,7 +52,8 @@
         0.0729,
         0.0918,
         0.0929,
-        0.1105
+        0.1105,
+        0.1169
       ],
       "other_count": 11,
       "leaders": [],
@@ -63,7 +63,7 @@
           "name": "AVB",
           "classification": "SETUP",
           "pct_from_sma50": 0.0,
-          "atr_ratio": 0.0014,
+          "atr_ratio": 0.0013,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -71,8 +71,8 @@
           "ticker": "EXR",
           "name": "EXR",
           "classification": "SETUP",
-          "pct_from_sma50": 1.7156,
-          "atr_ratio": 0.5152,
+          "pct_from_sma50": 0.8558,
+          "atr_ratio": 0.5031,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -80,8 +80,8 @@
           "ticker": "PSA",
           "name": "PSA",
           "classification": "SETUP",
-          "pct_from_sma50": 0.1885,
-          "atr_ratio": 0.5343,
+          "pct_from_sma50": -0.7872,
+          "atr_ratio": 0.5272,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -89,8 +89,8 @@
           "ticker": "CCI",
           "name": "CCI",
           "classification": "SETUP",
-          "pct_from_sma50": 1.9245,
-          "atr_ratio": 0.6017,
+          "pct_from_sma50": 2.2122,
+          "atr_ratio": 0.5825,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -99,21 +99,20 @@
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "rss": 0.1095,
+      "rss": 0.1067,
       "rss_rank": 89,
       "rss_slope": 0.0004,
       "rss_persist": 10,
       "trend": "positive",
       "breakout": false,
-      "map_50": 33.3333,
-      "map_200": 73.3333,
+      "map_50": 20.0,
+      "map_200": 66.6667,
       "map_band": "low",
       "rally_flag": false,
       "breadth_divergence": true,
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.101,
         0.0975,
         0.1065,
         0.0953,
@@ -132,17 +131,18 @@
         0.0964,
         0.119,
         0.1072,
-        0.1095
+        0.1095,
+        0.1067
       ],
       "other_count": 8,
       "leaders": [],
       "setups": [
         {
-          "ticker": "WMT",
-          "name": "WMT",
+          "ticker": "STZ",
+          "name": "STZ",
           "classification": "SETUP",
-          "pct_from_sma50": -0.8187,
-          "atr_ratio": 0.5696,
+          "pct_from_sma50": 2.0643,
+          "atr_ratio": 0.4809,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -150,8 +150,17 @@
           "ticker": "MDLZ",
           "name": "MDLZ",
           "classification": "SETUP",
-          "pct_from_sma50": -2.7875,
-          "atr_ratio": 0.584,
+          "pct_from_sma50": -2.3927,
+          "atr_ratio": 0.565,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "WMT",
+          "name": "WMT",
+          "classification": "SETUP",
+          "pct_from_sma50": -2.1546,
+          "atr_ratio": 0.5768,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -159,8 +168,8 @@
           "ticker": "CL",
           "name": "CL",
           "classification": "SETUP",
-          "pct_from_sma50": -0.0284,
-          "atr_ratio": 0.6058,
+          "pct_from_sma50": -1.1923,
+          "atr_ratio": 0.6078,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -168,8 +177,8 @@
           "ticker": "KMB",
           "name": "KMB",
           "classification": "SETUP",
-          "pct_from_sma50": -1.6027,
-          "atr_ratio": 0.6457,
+          "pct_from_sma50": -2.7773,
+          "atr_ratio": 0.6415,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -177,17 +186,8 @@
           "ticker": "COST",
           "name": "COST",
           "classification": "SETUP",
-          "pct_from_sma50": -1.6239,
-          "atr_ratio": 0.6896,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "MO",
-          "name": "MO",
-          "classification": "SETUP",
-          "pct_from_sma50": 0.165,
-          "atr_ratio": 0.725,
+          "pct_from_sma50": -2.7995,
+          "atr_ratio": 0.6866,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -195,8 +195,8 @@
           "ticker": "KO",
           "name": "KO",
           "classification": "SETUP",
-          "pct_from_sma50": -1.0337,
-          "atr_ratio": 0.7377,
+          "pct_from_sma50": -1.1502,
+          "atr_ratio": 0.6866,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -205,13 +205,13 @@
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "rss": 0.0893,
+      "rss": 0.0901,
       "rss_rank": 79,
       "rss_slope": 0.0005,
       "rss_persist": 9,
       "trend": "positive",
       "breakout": false,
-      "map_50": 33.3333,
+      "map_50": 20.0,
       "map_200": 26.6667,
       "map_band": "low",
       "rally_flag": false,
@@ -219,7 +219,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0668,
         0.0508,
         0.0633,
         0.0622,
@@ -238,7 +237,8 @@
         0.0846,
         0.1006,
         0.0677,
-        0.0893
+        0.0893,
+        0.0901
       ],
       "other_count": 12,
       "leaders": [],
@@ -247,8 +247,8 @@
           "ticker": "WEC",
           "name": "WEC",
           "classification": "SETUP",
-          "pct_from_sma50": 0.8388,
-          "atr_ratio": 0.5147,
+          "pct_from_sma50": -0.2231,
+          "atr_ratio": 0.5233,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -256,8 +256,8 @@
           "ticker": "DUK",
           "name": "DUK",
           "classification": "SETUP",
-          "pct_from_sma50": 0.1477,
-          "atr_ratio": 0.5317,
+          "pct_from_sma50": -0.7203,
+          "atr_ratio": 0.533,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -265,8 +265,8 @@
           "ticker": "ED",
           "name": "ED",
           "classification": "SETUP",
-          "pct_from_sma50": -0.8233,
-          "atr_ratio": 0.603,
+          "pct_from_sma50": -1.4008,
+          "atr_ratio": 0.5793,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -275,21 +275,20 @@
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "rss": 0.0881,
+      "rss": 0.0875,
       "rss_rank": 70,
-      "rss_slope": 0.0007,
+      "rss_slope": 0.0005,
       "rss_persist": 5,
       "trend": "positive",
       "breakout": false,
-      "map_50": 40.0,
-      "map_200": 60.0,
+      "map_50": 26.6667,
+      "map_200": 46.6667,
       "map_band": "low",
       "rally_flag": false,
       "breadth_divergence": true,
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0526,
         0.0527,
         0.0822,
         0.0709,
@@ -308,17 +307,18 @@
         0.0564,
         0.0703,
         0.0753,
-        0.0881
+        0.0881,
+        0.0875
       ],
-      "other_count": 11,
+      "other_count": 12,
       "leaders": [],
       "setups": [
         {
           "ticker": "HD",
           "name": "HD",
           "classification": "SETUP",
-          "pct_from_sma50": 0.9207,
-          "atr_ratio": 0.5483,
+          "pct_from_sma50": -0.7565,
+          "atr_ratio": 0.5526,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -326,17 +326,8 @@
           "ticker": "SBUX",
           "name": "SBUX",
           "classification": "SETUP",
-          "pct_from_sma50": 0.0969,
-          "atr_ratio": 0.6261,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "LOW",
-          "name": "LOW",
-          "classification": "SETUP",
-          "pct_from_sma50": 2.9417,
-          "atr_ratio": 0.6466,
+          "pct_from_sma50": -0.7992,
+          "atr_ratio": 0.6074,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -344,8 +335,8 @@
           "ticker": "MAR",
           "name": "MAR",
           "classification": "SETUP",
-          "pct_from_sma50": -0.0801,
-          "atr_ratio": 0.6653,
+          "pct_from_sma50": -2.0143,
+          "atr_ratio": 0.6913,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -354,10 +345,10 @@
     {
       "ticker": "XLV",
       "name": "Health Care",
-      "rss": 0.0818,
+      "rss": 0.0856,
       "rss_rank": 60,
-      "rss_slope": 0.0005,
-      "rss_persist": 9,
+      "rss_slope": 0.0008,
+      "rss_persist": 8,
       "trend": "positive",
       "breakout": false,
       "map_50": 13.3333,
@@ -368,7 +359,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0995,
         0.0982,
         0.0839,
         0.0758,
@@ -387,17 +377,18 @@
         0.0709,
         0.0873,
         0.0858,
-        0.0818
+        0.0818,
+        0.0856
       ],
-      "other_count": 12,
+      "other_count": 10,
       "leaders": [],
       "setups": [
         {
           "ticker": "DHR",
           "name": "DHR",
           "classification": "SETUP",
-          "pct_from_sma50": -2.8176,
-          "atr_ratio": 0.5627,
+          "pct_from_sma50": -2.758,
+          "atr_ratio": 0.5258,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -405,8 +396,8 @@
           "ticker": "ABBV",
           "name": "ABBV",
           "classification": "SETUP",
-          "pct_from_sma50": -1.5258,
-          "atr_ratio": 0.5933,
+          "pct_from_sma50": -2.3338,
+          "atr_ratio": 0.5854,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -414,8 +405,26 @@
           "ticker": "LLY",
           "name": "LLY",
           "classification": "SETUP",
-          "pct_from_sma50": 0.9608,
-          "atr_ratio": 0.6238,
+          "pct_from_sma50": 0.437,
+          "atr_ratio": 0.587,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "MDT",
+          "name": "MDT",
+          "classification": "SETUP",
+          "pct_from_sma50": -1.7978,
+          "atr_ratio": 0.7111,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "ABT",
+          "name": "ABT",
+          "classification": "SETUP",
+          "pct_from_sma50": -1.5344,
+          "atr_ratio": 0.7314,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -424,9 +433,9 @@
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "rss": 0.0761,
+      "rss": 0.0708,
       "rss_rank": 50,
-      "rss_slope": 0.0049,
+      "rss_slope": 0.0052,
       "rss_persist": 1,
       "trend": "positive",
       "breakout": false,
@@ -438,7 +447,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0001,
         -0.0056,
         0.0073,
         -0.0041,
@@ -457,9 +465,10 @@
         0.0549,
         0.071,
         0.0871,
-        0.0761
+        0.0761,
+        0.0708
       ],
-      "other_count": 13,
+      "other_count": 12,
       "leaders": [],
       "setups": [
         {
@@ -476,7 +485,16 @@
           "name": "WBD",
           "classification": "SETUP",
           "pct_from_sma50": 0.0,
-          "atr_ratio": 0.0179,
+          "atr_ratio": 0.0167,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "OMC",
+          "name": "OMC",
+          "classification": "SETUP",
+          "pct_from_sma50": 2.6528,
+          "atr_ratio": 0.6133,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -485,21 +503,20 @@
     {
       "ticker": "XLB",
       "name": "Materials",
-      "rss": 0.0467,
+      "rss": 0.0418,
       "rss_rank": 40,
-      "rss_slope": 0.0013,
+      "rss_slope": 0.001,
       "rss_persist": 0,
       "trend": "positive",
       "breakout": false,
       "map_50": 20.0,
-      "map_200": 46.6667,
+      "map_200": 40.0,
       "map_band": "low",
       "rally_flag": false,
       "breadth_divergence": true,
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0221,
         0.021,
         0.0226,
         0.0209,
@@ -518,7 +535,8 @@
         0.0596,
         0.0553,
         0.0558,
-        0.0467
+        0.0467,
+        0.0418
       ],
       "other_count": 13,
       "leaders": [],
@@ -527,8 +545,8 @@
           "ticker": "ECL",
           "name": "ECL",
           "classification": "SETUP",
-          "pct_from_sma50": -0.4565,
-          "atr_ratio": 0.7017,
+          "pct_from_sma50": -1.7491,
+          "atr_ratio": 0.7082,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -536,60 +554,8 @@
           "ticker": "SHW",
           "name": "SHW",
           "classification": "SETUP",
-          "pct_from_sma50": -0.7071,
-          "atr_ratio": 0.7417,
-          "vol_contraction": true,
-          "above_sma200": true
-        }
-      ]
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "rss": 0.0365,
-      "rss_rank": 30,
-      "rss_slope": 0.0022,
-      "rss_persist": 0,
-      "trend": "positive",
-      "breakout": false,
-      "map_50": 53.3333,
-      "map_200": 66.6667,
-      "map_band": "mid",
-      "rally_flag": false,
-      "breadth_divergence": false,
-      "udvr": null,
-      "map_granularity_pct": 6.7,
-      "rss_sparkline": [
-        0.0001,
-        0.0047,
-        0.0114,
-        0.0119,
-        0.0188,
-        0.0137,
-        0.0132,
-        0.0221,
-        0.0227,
-        0.0203,
-        0.0388,
-        0.0434,
-        0.0464,
-        0.0544,
-        0.04,
-        0.0285,
-        0.0344,
-        0.0325,
-        0.033,
-        0.0365
-      ],
-      "other_count": 14,
-      "leaders": [],
-      "setups": [
-        {
-          "ticker": "ADP",
-          "name": "ADP",
-          "classification": "SETUP",
-          "pct_from_sma50": 1.3954,
-          "atr_ratio": 0.7295,
+          "pct_from_sma50": -2.3595,
+          "atr_ratio": 0.7395,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -598,8 +564,8 @@
     {
       "ticker": "XLF",
       "name": "Financials",
-      "rss": 0.0355,
-      "rss_rank": 21,
+      "rss": 0.0386,
+      "rss_rank": 30,
       "rss_slope": -0.0008,
       "rss_persist": 0,
       "trend": "positive",
@@ -612,7 +578,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0519,
         0.0427,
         0.0354,
         0.0328,
@@ -631,7 +596,8 @@
         0.0482,
         0.0572,
         0.047,
-        0.0355
+        0.0355,
+        0.0386
       ],
       "other_count": 11,
       "leaders": [],
@@ -640,17 +606,8 @@
           "ticker": "BRK-B",
           "name": "BRK-B",
           "classification": "SETUP",
-          "pct_from_sma50": -0.5341,
-          "atr_ratio": 0.6946,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "MA",
-          "name": "MA",
-          "classification": "SETUP",
-          "pct_from_sma50": 1.5534,
-          "atr_ratio": 0.7,
+          "pct_from_sma50": -0.6183,
+          "atr_ratio": 0.6518,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -658,8 +615,17 @@
           "ticker": "SPGI",
           "name": "SPGI",
           "classification": "SETUP",
-          "pct_from_sma50": -1.7302,
-          "atr_ratio": 0.7112,
+          "pct_from_sma50": -2.4922,
+          "atr_ratio": 0.6802,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "MA",
+          "name": "MA",
+          "classification": "SETUP",
+          "pct_from_sma50": 0.2021,
+          "atr_ratio": 0.7002,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -667,8 +633,87 @@
           "ticker": "V",
           "name": "V",
           "classification": "SETUP",
-          "pct_from_sma50": 2.2027,
-          "atr_ratio": 0.7226,
+          "pct_from_sma50": 0.7275,
+          "atr_ratio": 0.7329,
+          "vol_contraction": true,
+          "above_sma200": true
+        }
+      ]
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "rss": 0.0363,
+      "rss_rank": 21,
+      "rss_slope": 0.002,
+      "rss_persist": 0,
+      "trend": "positive",
+      "breakout": false,
+      "map_50": 46.6667,
+      "map_200": 53.3333,
+      "map_band": "low",
+      "rally_flag": false,
+      "breadth_divergence": true,
+      "udvr": null,
+      "map_granularity_pct": 6.7,
+      "rss_sparkline": [
+        0.0047,
+        0.0114,
+        0.0119,
+        0.0188,
+        0.0137,
+        0.0132,
+        0.0221,
+        0.0227,
+        0.0203,
+        0.0388,
+        0.0434,
+        0.0464,
+        0.0544,
+        0.04,
+        0.0285,
+        0.0344,
+        0.0325,
+        0.033,
+        0.0365,
+        0.0363
+      ],
+      "other_count": 11,
+      "leaders": [],
+      "setups": [
+        {
+          "ticker": "RTX",
+          "name": "RTX",
+          "classification": "SETUP",
+          "pct_from_sma50": 1.7881,
+          "atr_ratio": 0.6001,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "GD",
+          "name": "GD",
+          "classification": "SETUP",
+          "pct_from_sma50": 1.9229,
+          "atr_ratio": 0.6463,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "LMT",
+          "name": "LMT",
+          "classification": "SETUP",
+          "pct_from_sma50": 0.374,
+          "atr_ratio": 0.719,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "ADP",
+          "name": "ADP",
+          "classification": "SETUP",
+          "pct_from_sma50": 0.1267,
+          "atr_ratio": 0.723,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -677,13 +722,13 @@
     {
       "ticker": "XLE",
       "name": "Energy",
-      "rss": -0.0138,
+      "rss": -0.0158,
       "rss_rank": 11,
-      "rss_slope": 0.0,
+      "rss_slope": -0.0003,
       "rss_persist": 0,
       "trend": "negative",
       "breakout": false,
-      "map_50": 6.6667,
+      "map_50": 0.0,
       "map_200": 26.6667,
       "map_band": "low",
       "rally_flag": false,
@@ -691,7 +736,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0179,
         0.0133,
         -0.0237,
         -0.0152,
@@ -710,7 +754,8 @@
         0.0537,
         0.0648,
         -0.0046,
-        -0.0138
+        -0.0138,
+        -0.0158
       ],
       "other_count": 15,
       "leaders": [],
@@ -719,7 +764,7 @@
     {
       "ticker": "XLK",
       "name": "Technology",
-      "rss": -0.0831,
+      "rss": -0.0827,
       "rss_rank": 1,
       "rss_slope": -0.0003,
       "rss_persist": 0,
@@ -733,7 +778,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        -0.0737,
         -0.0735,
         -0.0765,
         -0.0654,
@@ -752,7 +796,8 @@
         -0.0764,
         -0.0989,
         -0.0891,
-        -0.0831
+        -0.0831,
+        -0.0827
       ],
       "other_count": 15,
       "leaders": [],
