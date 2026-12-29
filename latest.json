@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T02:31:04Z",
-  "as_of_trading_date": "2026-12-24",
+  "generated_at_utc": "2026-12-29T04:20:46Z",
+  "as_of_trading_date": "2026-12-28",
   "benchmark": "SPY",
   "status": "ok",
   "config_hash": "67788161",
@@ -20,13 +20,13 @@
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "rss": 0.0816,
+      "rss": 0.0653,
       "rss_rank": 99,
-      "rss_slope": 0.0044,
+      "rss_slope": 0.0041,
       "rss_persist": 8,
       "trend": "positive",
       "breakout": true,
-      "map_50": 73.3333,
+      "map_50": 66.6667,
       "map_200": 66.6667,
       "map_band": "mid",
       "rally_flag": false,
@@ -34,7 +34,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0409,
         0.0538,
         0.0462,
         0.0292,
@@ -53,7 +52,8 @@
         0.0784,
         0.089,
         0.0775,
-        0.0816
+        0.0816,
+        0.0653
       ],
       "other_count": 10,
       "leaders": [
@@ -61,37 +61,37 @@
           "ticker": "DIS",
           "name": "DIS",
           "classification": "LEADER",
-          "rss": 0.1552,
-          "pct_from_52w_high": 0.0,
+          "rss": 0.1429,
+          "pct_from_52w_high": -0.7118,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 1.5133,
-          "suggested_stop": 133.24,
-          "suggested_shares": 165
+          "atr_14": 1.4745,
+          "suggested_stop": 132.35,
+          "suggested_shares": 169
         },
         {
           "ticker": "VZ",
           "name": "VZ",
           "classification": "LEADER",
-          "rss": 0.1116,
-          "pct_from_52w_high": -0.311,
+          "rss": 0.1151,
+          "pct_from_52w_high": -0.2332,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 0.405,
-          "suggested_stop": 50.48,
-          "suggested_shares": 617
+          "atr_14": 0.3789,
+          "suggested_stop": 50.57,
+          "suggested_shares": 659
         },
         {
           "ticker": "OMC",
           "name": "OMC",
           "classification": "LEADER",
-          "rss": 0.0942,
-          "pct_from_52w_high": -3.8664,
+          "rss": 0.0769,
+          "pct_from_52w_high": -4.5512,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 1.2276,
-          "suggested_stop": 88.79,
-          "suggested_shares": 203
+          "atr_14": 1.1863,
+          "suggested_stop": 88.23,
+          "suggested_shares": 210
         }
       ],
       "setups": [
@@ -109,7 +109,7 @@
           "name": "WBD",
           "classification": "SETUP",
           "pct_from_sma50": 0.0,
-          "atr_ratio": 0.0104,
+          "atr_ratio": 0.0097,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -118,9 +118,9 @@
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "rss": 0.0596,
+      "rss": 0.0623,
       "rss_rank": 89,
-      "rss_slope": 0.0014,
+      "rss_slope": 0.0013,
       "rss_persist": 10,
       "trend": "positive",
       "breakout": true,
@@ -132,7 +132,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.063,
         0.0391,
         0.0415,
         0.043,
@@ -151,7 +150,8 @@
         0.042,
         0.0583,
         0.0562,
-        0.0596
+        0.0596,
+        0.0623
       ],
       "other_count": 7,
       "leaders": [
@@ -159,73 +159,61 @@
           "ticker": "CCI",
           "name": "CCI",
           "classification": "LEADER",
-          "rss": 0.1138,
-          "pct_from_52w_high": -1.6168,
+          "rss": 0.1137,
+          "pct_from_52w_high": -1.6811,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 1.0114,
-          "suggested_stop": 89.87,
-          "suggested_shares": 247
+          "atr_14": 0.9434,
+          "suggested_stop": 89.94,
+          "suggested_shares": 264
         },
         {
           "ticker": "AMT",
           "name": "AMT",
           "classification": "LEADER",
-          "rss": 0.1075,
+          "rss": 0.1104,
           "pct_from_52w_high": 0.0,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 2.0064,
-          "suggested_stop": 200.28,
-          "suggested_shares": 124
+          "atr_14": 1.8667,
+          "suggested_stop": 200.61,
+          "suggested_shares": 133
         },
         {
           "ticker": "WELL",
           "name": "WELL",
           "classification": "LEADER",
-          "rss": 0.1071,
-          "pct_from_52w_high": 0.0,
+          "rss": 0.1035,
+          "pct_from_52w_high": -0.5659,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 2.3294,
-          "suggested_stop": 262.15,
-          "suggested_shares": 107
-        },
-        {
-          "ticker": "EXR",
-          "name": "EXR",
-          "classification": "LEADER",
-          "rss": 0.0904,
-          "pct_from_52w_high": -1.638,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 1.2354,
-          "suggested_stop": 156.66,
-          "suggested_shares": 202
+          "atr_14": 2.2708,
+          "suggested_stop": 260.76,
+          "suggested_shares": 110
         },
         {
           "ticker": "EQIX",
           "name": "EQIX",
           "classification": "LEADER",
-          "rss": 0.0734,
-          "pct_from_52w_high": -3.8515,
+          "rss": 0.0854,
+          "pct_from_52w_high": -3.4312,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 12.5571,
-          "suggested_stop": 1047.85,
-          "suggested_shares": 19
+          "atr_14": 11.9951,
+          "suggested_stop": 1053.66,
+          "suggested_shares": 20
         },
         {
-          "ticker": "PSA",
-          "name": "PSA",
+          "ticker": "EXR",
+          "name": "EXR",
           "classification": "LEADER",
-          "rss": 0.0591,
-          "pct_from_52w_high": -4.5455,
+          "rss": 0.0854,
+          "pct_from_52w_high": -1.7184,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 2.6472,
-          "suggested_stop": 321.89,
-          "suggested_shares": 94
+          "atr_14": 1.1564,
+          "suggested_stop": 156.69,
+          "suggested_shares": 216
         }
       ],
       "setups": [
@@ -234,7 +222,16 @@
           "name": "AVB",
           "classification": "SETUP",
           "pct_from_sma50": 0.0,
-          "atr_ratio": 0.0008,
+          "atr_ratio": 0.0007,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "PSA",
+          "name": "PSA",
+          "classification": "SETUP",
+          "pct_from_sma50": -0.1763,
+          "atr_ratio": 0.466,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -242,136 +239,8 @@
           "ticker": "SPG",
           "name": "SPG",
           "classification": "SETUP",
-          "pct_from_sma50": -0.0241,
-          "atr_ratio": 0.7014,
-          "vol_contraction": true,
-          "above_sma200": true
-        }
-      ]
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "rss": 0.0467,
-      "rss_rank": 79,
-      "rss_slope": -0.001,
-      "rss_persist": 7,
-      "trend": "positive",
-      "breakout": true,
-      "map_50": 60.0,
-      "map_200": 66.6667,
-      "map_band": "mid",
-      "rally_flag": false,
-      "breadth_divergence": false,
-      "udvr": null,
-      "map_granularity_pct": 6.7,
-      "rss_sparkline": [
-        0.0896,
-        0.0823,
-        0.077,
-        0.0728,
-        0.0692,
-        0.0759,
-        0.0668,
-        0.063,
-        0.0564,
-        0.0703,
-        0.0753,
-        0.0881,
-        0.0875,
-        0.071,
-        0.0486,
-        0.0548,
-        0.0414,
-        0.0546,
-        0.0482,
-        0.0467
-      ],
-      "other_count": 7,
-      "leaders": [
-        {
-          "ticker": "GM",
-          "name": "GM",
-          "classification": "LEADER",
-          "rss": 0.0986,
-          "pct_from_52w_high": -0.8222,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 1.7484,
-          "suggested_stop": 88.17,
-          "suggested_shares": 142
-        },
-        {
-          "ticker": "AMZN",
-          "name": "AMZN",
-          "classification": "LEADER",
-          "rss": 0.0877,
-          "pct_from_52w_high": -3.454,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 3.9963,
-          "suggested_stop": 266.22,
-          "suggested_shares": 62
-        },
-        {
-          "ticker": "ABNB",
-          "name": "ABNB",
-          "classification": "LEADER",
-          "rss": 0.0773,
-          "pct_from_52w_high": -3.0866,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 2.6206,
-          "suggested_stop": 179.38,
-          "suggested_shares": 95
-        },
-        {
-          "ticker": "SBUX",
-          "name": "SBUX",
-          "classification": "LEADER",
-          "rss": 0.0756,
-          "pct_from_52w_high": -4.1904,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 1.4105,
-          "suggested_stop": 103.84,
-          "suggested_shares": 177
-        }
-      ],
-      "setups": [
-        {
-          "ticker": "HD",
-          "name": "HD",
-          "classification": "SETUP",
-          "pct_from_sma50": -1.7548,
-          "atr_ratio": 0.4571,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "LOW",
-          "name": "LOW",
-          "classification": "SETUP",
-          "pct_from_sma50": -0.2872,
-          "atr_ratio": 0.5268,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "MAR",
-          "name": "MAR",
-          "classification": "SETUP",
-          "pct_from_sma50": -1.8525,
-          "atr_ratio": 0.577,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "TSLA",
-          "name": "TSLA",
-          "classification": "SETUP",
-          "pct_from_sma50": 2.7229,
-          "atr_ratio": 0.6009,
+          "pct_from_sma50": 0.0009,
+          "atr_ratio": 0.6632,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -380,10 +249,10 @@
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "rss": 0.0321,
-      "rss_rank": 70,
-      "rss_slope": -0.0013,
-      "rss_persist": 4,
+      "rss": 0.0403,
+      "rss_rank": 79,
+      "rss_slope": -0.0015,
+      "rss_persist": 5,
       "trend": "positive",
       "breakout": false,
       "map_50": 80.0,
@@ -394,7 +263,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0673,
         0.0503,
         0.0806,
         0.0852,
@@ -413,7 +281,8 @@
         0.0245,
         0.0401,
         0.0352,
-        0.0321
+        0.0321,
+        0.0403
       ],
       "other_count": 8,
       "leaders": [
@@ -421,73 +290,73 @@
           "ticker": "AWK",
           "name": "AWK",
           "classification": "LEADER",
-          "rss": 0.0836,
-          "pct_from_52w_high": -3.2767,
+          "rss": 0.0868,
+          "pct_from_52w_high": -3.3145,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 1.4099,
-          "suggested_stop": 150.97,
-          "suggested_shares": 177
+          "atr_14": 1.3134,
+          "suggested_stop": 151.1,
+          "suggested_shares": 190
         },
         {
           "ticker": "WEC",
           "name": "WEC",
           "classification": "LEADER",
-          "rss": 0.0568,
-          "pct_from_52w_high": -1.2402,
+          "rss": 0.0704,
+          "pct_from_52w_high": -1.2066,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 0.8039,
-          "suggested_stop": 116.25,
-          "suggested_shares": 310
-        },
-        {
-          "ticker": "ED",
-          "name": "ED",
-          "classification": "LEADER",
-          "rss": 0.0428,
-          "pct_from_52w_high": -3.1096,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 0.9262,
-          "suggested_stop": 116.24,
-          "suggested_shares": 269
+          "atr_14": 0.7493,
+          "suggested_stop": 116.4,
+          "suggested_shares": 333
         },
         {
           "ticker": "DUK",
           "name": "DUK",
           "classification": "LEADER",
-          "rss": 0.0419,
-          "pct_from_52w_high": -2.4008,
+          "rss": 0.0552,
+          "pct_from_52w_high": -2.431,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 0.9157,
-          "suggested_stop": 127.31,
-          "suggested_shares": 273
+          "atr_14": 0.8531,
+          "suggested_stop": 127.39,
+          "suggested_shares": 293
         },
         {
-          "ticker": "XEL",
-          "name": "XEL",
+          "ticker": "ED",
+          "name": "ED",
           "classification": "LEADER",
-          "rss": 0.0387,
-          "pct_from_52w_high": -2.9646,
+          "rss": 0.0483,
+          "pct_from_52w_high": -3.364,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 0.7479,
-          "suggested_stop": 78.72,
-          "suggested_shares": 334
+          "atr_14": 0.8822,
+          "suggested_stop": 116.02,
+          "suggested_shares": 283
         },
         {
           "ticker": "SO",
           "name": "SO",
           "classification": "LEADER",
-          "rss": 0.035,
-          "pct_from_52w_high": -3.984,
+          "rss": 0.0471,
+          "pct_from_52w_high": -3.9331,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 0.6495,
-          "suggested_stop": 93.08,
-          "suggested_shares": 384
+          "atr_14": 0.6067,
+          "suggested_stop": 93.22,
+          "suggested_shares": 412
+        },
+        {
+          "ticker": "XEL",
+          "name": "XEL",
+          "classification": "LEADER",
+          "rss": 0.0414,
+          "pct_from_52w_high": -3.6662,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 0.7359,
+          "suggested_stop": 78.17,
+          "suggested_shares": 339
         }
       ],
       "setups": [
@@ -495,8 +364,145 @@
           "ticker": "D",
           "name": "D",
           "classification": "SETUP",
-          "pct_from_sma50": 0.7598,
-          "atr_ratio": 0.5965,
+          "pct_from_sma50": 0.9295,
+          "atr_ratio": 0.5715,
+          "vol_contraction": true,
+          "above_sma200": true
+        }
+      ]
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "rss": 0.0345,
+      "rss_rank": 70,
+      "rss_slope": -0.001,
+      "rss_persist": 8,
+      "trend": "positive",
+      "breakout": true,
+      "map_50": 60.0,
+      "map_200": 73.3333,
+      "map_band": "mid",
+      "rally_flag": false,
+      "breadth_divergence": false,
+      "udvr": null,
+      "map_granularity_pct": 6.7,
+      "rss_sparkline": [
+        0.0823,
+        0.077,
+        0.0728,
+        0.0692,
+        0.0759,
+        0.0668,
+        0.063,
+        0.0564,
+        0.0703,
+        0.0753,
+        0.0881,
+        0.0875,
+        0.071,
+        0.0486,
+        0.0548,
+        0.0414,
+        0.0546,
+        0.0482,
+        0.0467,
+        0.0345
+      ],
+      "other_count": 6,
+      "leaders": [
+        {
+          "ticker": "GM",
+          "name": "GM",
+          "classification": "LEADER",
+          "rss": 0.0881,
+          "pct_from_52w_high": -1.731,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 1.6835,
+          "suggested_stop": 87.46,
+          "suggested_shares": 148
+        },
+        {
+          "ticker": "AMZN",
+          "name": "AMZN",
+          "classification": "LEADER",
+          "rss": 0.081,
+          "pct_from_52w_high": -3.5138,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 3.723,
+          "suggested_stop": 266.59,
+          "suggested_shares": 67
+        },
+        {
+          "ticker": "SBUX",
+          "name": "SBUX",
+          "classification": "LEADER",
+          "rss": 0.0717,
+          "pct_from_52w_high": -3.0856,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 1.3976,
+          "suggested_stop": 105.09,
+          "suggested_shares": 178
+        },
+        {
+          "ticker": "ABNB",
+          "name": "ABNB",
+          "classification": "LEADER",
+          "rss": 0.041,
+          "pct_from_52w_high": -4.231,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 2.5891,
+          "suggested_stop": 177.26,
+          "suggested_shares": 96
+        }
+      ],
+      "setups": [
+        {
+          "ticker": "HD",
+          "name": "HD",
+          "classification": "SETUP",
+          "pct_from_sma50": -2.1408,
+          "atr_ratio": 0.4413,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "LOW",
+          "name": "LOW",
+          "classification": "SETUP",
+          "pct_from_sma50": -0.3547,
+          "atr_ratio": 0.5025,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "ORLY",
+          "name": "ORLY",
+          "classification": "SETUP",
+          "pct_from_sma50": -0.0264,
+          "atr_ratio": 0.5476,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "MAR",
+          "name": "MAR",
+          "classification": "SETUP",
+          "pct_from_sma50": -1.3009,
+          "atr_ratio": 0.5659,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "TSLA",
+          "name": "TSLA",
+          "classification": "SETUP",
+          "pct_from_sma50": 0.5927,
+          "atr_ratio": 0.6008,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -505,9 +511,9 @@
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "rss": 0.0311,
+      "rss": 0.0317,
       "rss_rank": 60,
-      "rss_slope": -0.0005,
+      "rss_slope": -0.0008,
       "rss_persist": 0,
       "trend": "positive",
       "breakout": false,
@@ -519,7 +525,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0227,
         0.0203,
         0.0388,
         0.0434,
@@ -538,57 +543,58 @@
         0.0218,
         0.0269,
         0.0343,
-        0.0311
+        0.0311,
+        0.0317
       ],
-      "other_count": 10,
+      "other_count": 9,
       "leaders": [
         {
           "ticker": "UPS",
           "name": "UPS",
           "classification": "LEADER",
-          "rss": 0.1163,
-          "pct_from_52w_high": -3.3577,
+          "rss": 0.1143,
+          "pct_from_52w_high": -3.1394,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 1.4189,
-          "suggested_stop": 112.29,
-          "suggested_shares": 176
+          "atr_14": 1.3362,
+          "suggested_stop": 112.72,
+          "suggested_shares": 187
         },
         {
           "ticker": "GD",
           "name": "GD",
           "classification": "LEADER",
-          "rss": 0.0982,
-          "pct_from_52w_high": -3.6998,
+          "rss": 0.0965,
+          "pct_from_52w_high": -3.8791,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 3.8322,
-          "suggested_stop": 373.66,
-          "suggested_shares": 65
+          "atr_14": 3.6092,
+          "suggested_stop": 373.39,
+          "suggested_shares": 69
         },
         {
           "ticker": "ADP",
           "name": "ADP",
           "classification": "LEADER",
-          "rss": 0.0743,
-          "pct_from_52w_high": -1.3359,
+          "rss": 0.0754,
+          "pct_from_52w_high": -0.8202,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 3.3705,
-          "suggested_stop": 310.85,
-          "suggested_shares": 74
+          "atr_14": 3.2484,
+          "suggested_stop": 312.75,
+          "suggested_shares": 76
         },
         {
           "ticker": "EMR",
           "name": "EMR",
           "classification": "LEADER",
-          "rss": 0.0338,
-          "pct_from_52w_high": -3.7191,
+          "rss": 0.0301,
+          "pct_from_52w_high": -3.4965,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 2.4526,
-          "suggested_stop": 159.48,
-          "suggested_shares": 101
+          "atr_14": 2.3045,
+          "suggested_stop": 160.16,
+          "suggested_shares": 108
         }
       ],
       "setups": [
@@ -596,8 +602,17 @@
           "ticker": "UNP",
           "name": "UNP",
           "classification": "SETUP",
-          "pct_from_sma50": -1.3981,
-          "atr_ratio": 0.6942,
+          "pct_from_sma50": -0.4681,
+          "atr_ratio": 0.6914,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "DE",
+          "name": "DE",
+          "classification": "SETUP",
+          "pct_from_sma50": -1.249,
+          "atr_ratio": 0.715,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -606,10 +621,10 @@
     {
       "ticker": "XLV",
       "name": "Health Care",
-      "rss": 0.0256,
+      "rss": 0.0254,
       "rss_rank": 50,
-      "rss_slope": -0.0013,
-      "rss_persist": 5,
+      "rss_slope": -0.0015,
+      "rss_persist": 4,
       "trend": "positive",
       "breakout": true,
       "map_50": 40.0,
@@ -620,7 +635,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0873,
         0.0629,
         0.0656,
         0.0539,
@@ -639,57 +653,58 @@
         0.0276,
         0.039,
         0.0362,
-        0.0256
+        0.0256,
+        0.0254
       ],
-      "other_count": 6,
+      "other_count": 7,
       "leaders": [
         {
           "ticker": "AMGN",
           "name": "AMGN",
           "classification": "LEADER",
-          "rss": 0.0663,
-          "pct_from_52w_high": -1.8358,
+          "rss": 0.0598,
+          "pct_from_52w_high": -2.1675,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 5.108,
-          "suggested_stop": 466.22,
-          "suggested_shares": 48
+          "atr_14": 4.8582,
+          "suggested_stop": 465.11,
+          "suggested_shares": 51
         },
         {
           "ticker": "TMO",
           "name": "TMO",
           "classification": "LEADER",
-          "rss": 0.066,
-          "pct_from_52w_high": 0.0,
+          "rss": 0.0593,
+          "pct_from_52w_high": -0.1401,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 9.0104,
-          "suggested_stop": 710.25,
-          "suggested_shares": 27
+          "atr_14": 8.4397,
+          "suggested_stop": 710.37,
+          "suggested_shares": 29
         },
         {
           "ticker": "DHR",
           "name": "DHR",
           "classification": "LEADER",
-          "rss": 0.056,
-          "pct_from_52w_high": -0.8467,
+          "rss": 0.049,
+          "pct_from_52w_high": -1.0082,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 2.7274,
-          "suggested_stop": 233.54,
-          "suggested_shares": 91
+          "atr_14": 2.5604,
+          "suggested_stop": 233.48,
+          "suggested_shares": 97
         },
         {
           "ticker": "ABBV",
           "name": "ABBV",
           "classification": "LEADER",
-          "rss": 0.0233,
-          "pct_from_52w_high": -2.551,
+          "rss": 0.0387,
+          "pct_from_52w_high": -2.3545,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 2.4184,
-          "suggested_stop": 287.78,
-          "suggested_shares": 103
+          "atr_14": 2.2878,
+          "suggested_stop": 288.63,
+          "suggested_shares": 109
         }
       ],
       "setups": [
@@ -697,17 +712,8 @@
           "ticker": "LLY",
           "name": "LLY",
           "classification": "SETUP",
-          "pct_from_sma50": -0.9157,
-          "atr_ratio": 0.5061,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "MDT",
-          "name": "MDT",
-          "classification": "SETUP",
-          "pct_from_sma50": -2.3567,
-          "atr_ratio": 0.5579,
+          "pct_from_sma50": -1.3149,
+          "atr_ratio": 0.4813,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -715,17 +721,8 @@
           "ticker": "ISRG",
           "name": "ISRG",
           "classification": "SETUP",
-          "pct_from_sma50": 1.7552,
-          "atr_ratio": 0.5627,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "ABT",
-          "name": "ABT",
-          "classification": "SETUP",
-          "pct_from_sma50": 2.0988,
-          "atr_ratio": 0.6293,
+          "pct_from_sma50": 1.2785,
+          "atr_ratio": 0.5359,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -733,127 +730,17 @@
           "ticker": "MRK",
           "name": "MRK",
           "classification": "SETUP",
-          "pct_from_sma50": -2.5348,
-          "atr_ratio": 0.6304,
-          "vol_contraction": true,
-          "above_sma200": true
-        }
-      ]
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "rss": 0.0228,
-      "rss_rank": 40,
-      "rss_slope": -0.0018,
-      "rss_persist": 0,
-      "trend": "positive",
-      "breakout": false,
-      "map_50": 40.0,
-      "map_200": 46.6667,
-      "map_band": "low",
-      "rally_flag": false,
-      "breadth_divergence": true,
-      "udvr": null,
-      "map_granularity_pct": 6.7,
-      "rss_sparkline": [
-        0.0541,
-        0.0354,
-        0.0395,
-        0.0378,
-        0.0292,
-        0.0375,
-        0.0484,
-        0.0513,
-        0.0482,
-        0.0572,
-        0.047,
-        0.0355,
-        0.0386,
-        0.0394,
-        0.0303,
-        0.0248,
-        0.0148,
-        0.0275,
-        0.0235,
-        0.0228
-      ],
-      "other_count": 8,
-      "leaders": [
-        {
-          "ticker": "V",
-          "name": "V",
-          "classification": "LEADER",
-          "rss": 0.0976,
-          "pct_from_52w_high": 0.0,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 4.3857,
-          "suggested_stop": 438.64,
-          "suggested_shares": 57
-        },
-        {
-          "ticker": "MA",
-          "name": "MA",
-          "classification": "LEADER",
-          "rss": 0.0912,
-          "pct_from_52w_high": 0.0,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 6.9793,
-          "suggested_stop": 671.53,
-          "suggested_shares": 35
-        },
-        {
-          "ticker": "BRK-B",
-          "name": "BRK-B",
-          "classification": "LEADER",
-          "rss": 0.071,
-          "pct_from_52w_high": -0.8601,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 4.2528,
-          "suggested_stop": 579.33,
-          "suggested_shares": 58
-        },
-        {
-          "ticker": "PGR",
-          "name": "PGR",
-          "classification": "LEADER",
-          "rss": 0.0358,
-          "pct_from_52w_high": -3.6297,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 2.2174,
-          "suggested_stop": 226.03,
-          "suggested_shares": 112
-        }
-      ],
-      "setups": [
-        {
-          "ticker": "SPGI",
-          "name": "SPGI",
-          "classification": "SETUP",
-          "pct_from_sma50": 2.4891,
-          "atr_ratio": 0.5863,
+          "pct_from_sma50": -2.889,
+          "atr_ratio": 0.6044,
           "vol_contraction": true,
           "above_sma200": true
         },
         {
-          "ticker": "CB",
-          "name": "CB",
+          "ticker": "ABT",
+          "name": "ABT",
           "classification": "SETUP",
-          "pct_from_sma50": -0.7775,
-          "atr_ratio": 0.6366,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "BLK",
-          "name": "BLK",
-          "classification": "SETUP",
-          "pct_from_sma50": -0.4371,
-          "atr_ratio": 0.6384,
+          "pct_from_sma50": 1.5623,
+          "atr_ratio": 0.6056,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -862,13 +749,13 @@
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "rss": 0.0122,
-      "rss_rank": 30,
-      "rss_slope": -0.0023,
-      "rss_persist": 6,
+      "rss": 0.0187,
+      "rss_rank": 40,
+      "rss_slope": -0.0024,
+      "rss_persist": 5,
       "trend": "positive",
       "breakout": true,
-      "map_50": 26.6667,
+      "map_50": 20.0,
       "map_200": 73.3333,
       "map_band": "low",
       "rally_flag": false,
@@ -876,7 +763,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.1093,
         0.0723,
         0.0851,
         0.0831,
@@ -895,33 +781,34 @@
         0.012,
         0.0314,
         0.0257,
-        0.0122
+        0.0122,
+        0.0187
       ],
-      "other_count": 7,
+      "other_count": 6,
       "leaders": [
         {
           "ticker": "PG",
           "name": "PG",
           "classification": "LEADER",
-          "rss": 0.0749,
-          "pct_from_52w_high": -0.3332,
+          "rss": 0.0753,
+          "pct_from_52w_high": -0.977,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 1.1975,
-          "suggested_stop": 174.09,
-          "suggested_shares": 208
+          "atr_14": 1.1934,
+          "suggested_stop": 172.96,
+          "suggested_shares": 209
         },
         {
           "ticker": "MO",
           "name": "MO",
           "classification": "LEADER",
-          "rss": 0.0413,
-          "pct_from_52w_high": -2.3461,
+          "rss": 0.045,
+          "pct_from_52w_high": -2.1695,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 0.8124,
-          "suggested_stop": 75.8,
-          "suggested_shares": 307
+          "atr_14": 0.7643,
+          "suggested_stop": 76.03,
+          "suggested_shares": 327
         }
       ],
       "setups": [
@@ -929,8 +816,8 @@
           "ticker": "MDLZ",
           "name": "MDLZ",
           "classification": "SETUP",
-          "pct_from_sma50": -1.9647,
-          "atr_ratio": 0.4875,
+          "pct_from_sma50": -1.3439,
+          "atr_ratio": 0.4797,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -938,8 +825,8 @@
           "ticker": "CL",
           "name": "CL",
           "classification": "SETUP",
-          "pct_from_sma50": -0.4256,
-          "atr_ratio": 0.5155,
+          "pct_from_sma50": -1.0979,
+          "atr_ratio": 0.507,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -947,8 +834,8 @@
           "ticker": "WMT",
           "name": "WMT",
           "classification": "SETUP",
-          "pct_from_sma50": 0.1571,
-          "atr_ratio": 0.5375,
+          "pct_from_sma50": -0.2516,
+          "atr_ratio": 0.5174,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -956,8 +843,8 @@
           "ticker": "KO",
           "name": "KO",
           "classification": "SETUP",
-          "pct_from_sma50": -1.0693,
-          "atr_ratio": 0.5688,
+          "pct_from_sma50": -0.2985,
+          "atr_ratio": 0.5791,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -965,8 +852,8 @@
           "ticker": "KHC",
           "name": "KHC",
           "classification": "SETUP",
-          "pct_from_sma50": -0.2132,
-          "atr_ratio": 0.6298,
+          "pct_from_sma50": -0.1586,
+          "atr_ratio": 0.5904,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -974,8 +861,136 @@
           "ticker": "COST",
           "name": "COST",
           "classification": "SETUP",
-          "pct_from_sma50": -0.0743,
-          "atr_ratio": 0.6669,
+          "pct_from_sma50": -0.0961,
+          "atr_ratio": 0.6251,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "SYY",
+          "name": "SYY",
+          "classification": "SETUP",
+          "pct_from_sma50": -0.2438,
+          "atr_ratio": 0.7394,
+          "vol_contraction": true,
+          "above_sma200": true
+        }
+      ]
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "rss": 0.0187,
+      "rss_rank": 30,
+      "rss_slope": -0.0016,
+      "rss_persist": 0,
+      "trend": "positive",
+      "breakout": false,
+      "map_50": 40.0,
+      "map_200": 46.6667,
+      "map_band": "low",
+      "rally_flag": false,
+      "breadth_divergence": true,
+      "udvr": null,
+      "map_granularity_pct": 6.7,
+      "rss_sparkline": [
+        0.0354,
+        0.0395,
+        0.0378,
+        0.0292,
+        0.0375,
+        0.0484,
+        0.0513,
+        0.0482,
+        0.0572,
+        0.047,
+        0.0355,
+        0.0386,
+        0.0394,
+        0.0303,
+        0.0248,
+        0.0148,
+        0.0275,
+        0.0235,
+        0.0228,
+        0.0187
+      ],
+      "other_count": 8,
+      "leaders": [
+        {
+          "ticker": "V",
+          "name": "V",
+          "classification": "LEADER",
+          "rss": 0.0913,
+          "pct_from_52w_high": -0.0738,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 4.096,
+          "suggested_stop": 438.89,
+          "suggested_shares": 61
+        },
+        {
+          "ticker": "BRK-B",
+          "name": "BRK-B",
+          "classification": "LEADER",
+          "rss": 0.0805,
+          "pct_from_52w_high": -0.6324,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 4.0455,
+          "suggested_stop": 581.1,
+          "suggested_shares": 61
+        },
+        {
+          "ticker": "MA",
+          "name": "MA",
+          "classification": "LEADER",
+          "rss": 0.0802,
+          "pct_from_52w_high": -0.5077,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 6.7293,
+          "suggested_stop": 668.55,
+          "suggested_shares": 37
+        },
+        {
+          "ticker": "PGR",
+          "name": "PGR",
+          "classification": "LEADER",
+          "rss": 0.0479,
+          "pct_from_52w_high": -3.362,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 2.1047,
+          "suggested_stop": 226.89,
+          "suggested_shares": 118
+        }
+      ],
+      "setups": [
+        {
+          "ticker": "SPGI",
+          "name": "SPGI",
+          "classification": "SETUP",
+          "pct_from_sma50": 2.3828,
+          "atr_ratio": 0.548,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "BLK",
+          "name": "BLK",
+          "classification": "SETUP",
+          "pct_from_sma50": -0.5167,
+          "atr_ratio": 0.5945,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "CB",
+          "name": "CB",
+          "classification": "SETUP",
+          "pct_from_sma50": -0.6159,
+          "atr_ratio": 0.603,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -984,21 +999,20 @@
     {
       "ticker": "XLB",
       "name": "Materials",
-      "rss": 0.0009,
+      "rss": -0.0019,
       "rss_rank": 21,
       "rss_slope": -0.0037,
       "rss_persist": 0,
-      "trend": "positive",
+      "trend": "negative",
       "breakout": false,
-      "map_50": 40.0,
+      "map_50": 33.3333,
       "map_200": 60.0,
       "map_band": "low",
       "rally_flag": false,
-      "breadth_divergence": true,
+      "breadth_divergence": false,
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        0.0586,
         0.0433,
         0.0361,
         0.0447,
@@ -1017,7 +1031,8 @@
         0.0016,
         0.0108,
         0.0079,
-        0.0009
+        0.0009,
+        -0.0019
       ],
       "other_count": 9,
       "leaders": [
@@ -1025,25 +1040,37 @@
           "ticker": "NUE",
           "name": "NUE",
           "classification": "LEADER",
-          "rss": 0.0871,
-          "pct_from_52w_high": -0.6807,
+          "rss": 0.0931,
+          "pct_from_52w_high": 0.0,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 4.7888,
-          "suggested_stop": 266.18,
-          "suggested_shares": 52
+          "atr_14": 4.6539,
+          "suggested_stop": 269.35,
+          "suggested_shares": 53
+        },
+        {
+          "ticker": "DD",
+          "name": "DD",
+          "classification": "LEADER",
+          "rss": 0.0834,
+          "pct_from_52w_high": -4.5047,
+          "above_sma50": true,
+          "above_sma200": true,
+          "atr_14": 2.165,
+          "suggested_stop": 149.15,
+          "suggested_shares": 115
         },
         {
           "ticker": "ECL",
           "name": "ECL",
           "classification": "LEADER",
-          "rss": 0.0394,
-          "pct_from_52w_high": -2.5999,
+          "rss": 0.0383,
+          "pct_from_52w_high": -2.765,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 2.7286,
-          "suggested_stop": 301.36,
-          "suggested_shares": 91
+          "atr_14": 2.5708,
+          "suggested_stop": 301.16,
+          "suggested_shares": 97
         }
       ],
       "setups": [
@@ -1051,8 +1078,8 @@
           "ticker": "SHW",
           "name": "SHW",
           "classification": "SETUP",
-          "pct_from_sma50": 0.2093,
-          "atr_ratio": 0.5545,
+          "pct_from_sma50": -0.4311,
+          "atr_ratio": 0.5345,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -1060,17 +1087,8 @@
           "ticker": "PPG",
           "name": "PPG",
           "classification": "SETUP",
-          "pct_from_sma50": -1.639,
-          "atr_ratio": 0.6187,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "VMC",
-          "name": "VMC",
-          "classification": "SETUP",
-          "pct_from_sma50": 2.6098,
-          "atr_ratio": 0.6399,
+          "pct_from_sma50": -1.5765,
+          "atr_ratio": 0.5824,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -1078,8 +1096,8 @@
           "ticker": "LIN",
           "name": "LIN",
           "classification": "SETUP",
-          "pct_from_sma50": -0.7551,
-          "atr_ratio": 0.6663,
+          "pct_from_sma50": -0.427,
+          "atr_ratio": 0.6442,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -1088,13 +1106,13 @@
     {
       "ticker": "XLE",
       "name": "Energy",
-      "rss": -0.0218,
+      "rss": -0.0079,
       "rss_rank": 11,
       "rss_slope": -0.0021,
       "rss_persist": 0,
       "trend": "negative",
       "breakout": false,
-      "map_50": 20.0,
+      "map_50": 26.6667,
       "map_200": 66.6667,
       "map_band": "low",
       "rally_flag": false,
@@ -1102,7 +1120,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        -0.0162,
         -0.0301,
         0.0318,
         0.0223,
@@ -1121,47 +1138,58 @@
         -0.0223,
         0.006,
         -0.0123,
-        -0.0218
+        -0.0218,
+        -0.0079
       ],
-      "other_count": 13,
+      "other_count": 12,
       "leaders": [
         {
           "ticker": "TRGP",
           "name": "TRGP",
           "classification": "LEADER",
-          "rss": 0.0885,
-          "pct_from_52w_high": 0.0,
+          "rss": 0.1118,
+          "pct_from_52w_high": -0.2875,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 5.2694,
-          "suggested_stop": 305.98,
-          "suggested_shares": 47
+          "atr_14": 4.958,
+          "suggested_stop": 305.69,
+          "suggested_shares": 50
         },
         {
           "ticker": "KMI",
           "name": "KMI",
           "classification": "LEADER",
-          "rss": 0.0499,
-          "pct_from_52w_high": -1.0746,
+          "rss": 0.0517,
+          "pct_from_52w_high": -1.946,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 0.4591,
-          "suggested_stop": 33.14,
-          "suggested_shares": 544
+          "atr_14": 0.4477,
+          "suggested_stop": 32.86,
+          "suggested_shares": 558
         }
       ],
-      "setups": []
+      "setups": [
+        {
+          "ticker": "EOG",
+          "name": "EOG",
+          "classification": "SETUP",
+          "pct_from_sma50": -1.6771,
+          "atr_ratio": 0.7315,
+          "vol_contraction": true,
+          "above_sma200": true
+        }
+      ]
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "rss": -0.0356,
+      "rss": -0.0346,
       "rss_rank": 1,
-      "rss_slope": 0.0018,
+      "rss_slope": 0.0017,
       "rss_persist": 0,
       "trend": "negative",
       "breakout": false,
-      "map_50": 40.0,
+      "map_50": 33.3333,
       "map_200": 53.3333,
       "map_band": "low",
       "rally_flag": false,
@@ -1169,7 +1197,6 @@
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
-        -0.0943,
         -0.0773,
         -0.0772,
         -0.0615,
@@ -1188,7 +1215,8 @@
         -0.0235,
         -0.0485,
         -0.039,
-        -0.0356
+        -0.0356,
+        -0.0346
       ],
       "other_count": 13,
       "leaders": [
@@ -1196,28 +1224,26 @@
           "ticker": "CSCO",
           "name": "CSCO",
           "classification": "LEADER",
-          "rss": 0.1999,
-          "pct_from_52w_high": 0.0,
+          "rss": 0.202,
+          "pct_from_52w_high": -0.7731,
           "above_sma50": true,
           "above_sma200": true,
-          "atr_14": 2.4466,
-          "suggested_stop": 128.34,
-          "suggested_shares": 102
-        },
+          "atr_14": 2.3454,
+          "suggested_stop": 127.51,
+          "suggested_shares": 106
+        }
+      ],
+      "setups": [
         {
           "ticker": "AAPL",
           "name": "AAPL",
-          "classification": "LEADER",
-          "rss": 0.0095,
-          "pct_from_52w_high": -3.5896,
-          "above_sma50": true,
-          "above_sma200": true,
-          "atr_14": 3.6322,
-          "suggested_stop": 338.41,
-          "suggested_shares": 68
+          "classification": "SETUP",
+          "pct_from_sma50": -0.53,
+          "atr_ratio": 0.5969,
+          "vol_contraction": true,
+          "above_sma200": true
         }
-      ],
-      "setups": []
+      ]
     }
   ]
 }
