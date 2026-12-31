@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T20:06:34Z",
+  "generated_at_utc": "2026-12-31T02:55:57Z",
   "as_of_trading_date": "2026-12-30",
   "benchmark": "SPY",
-  "status": "intraday",
+  "status": "ok",
   "config_hash": "67788161",
   "provider": "tiingo-iex",
   "regime": {
@@ -20,7 +20,7 @@
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "rss": 0.067,
+      "rss": 0.0627,
       "rss_rank": 99,
       "rss_slope": 0.0004,
       "rss_persist": 10,
@@ -53,9 +53,9 @@
         0.0596,
         0.0623,
         0.0587,
-        0.067
+        0.0627
       ],
-      "other_count": 11,
+      "other_count": 10,
       "leaders": [],
       "setups": [
         {
@@ -71,8 +71,8 @@
           "ticker": "EXR",
           "name": "EXR",
           "classification": "SETUP",
-          "pct_from_sma50": 0.7138,
-          "atr_ratio": 0.4465,
+          "pct_from_sma50": 0.6509,
+          "atr_ratio": 0.4492,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -80,8 +80,17 @@
           "ticker": "PSA",
           "name": "PSA",
           "classification": "SETUP",
-          "pct_from_sma50": -1.6423,
-          "atr_ratio": 0.4499,
+          "pct_from_sma50": -1.7008,
+          "atr_ratio": 0.4525,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "CCI",
+          "name": "CCI",
+          "classification": "SETUP",
+          "pct_from_sma50": 2.8715,
+          "atr_ratio": 0.5632,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -89,8 +98,8 @@
           "ticker": "SPG",
           "name": "SPG",
           "classification": "SETUP",
-          "pct_from_sma50": -0.9633,
-          "atr_ratio": 0.6575,
+          "pct_from_sma50": -1.2815,
+          "atr_ratio": 0.676,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -99,7 +108,7 @@
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "rss": 0.0551,
+      "rss": 0.0557,
       "rss_rank": 89,
       "rss_slope": 0.0035,
       "rss_persist": 10,
@@ -132,9 +141,9 @@
         0.0816,
         0.0653,
         0.0599,
-        0.0551
+        0.0557
       ],
-      "other_count": 12,
+      "other_count": 13,
       "leaders": [],
       "setups": [
         {
@@ -154,22 +163,13 @@
           "atr_ratio": 0.0084,
           "vol_contraction": true,
           "above_sma200": true
-        },
-        {
-          "ticker": "MTCH",
-          "name": "MTCH",
-          "classification": "SETUP",
-          "pct_from_sma50": 0.9043,
-          "atr_ratio": 0.7477,
-          "vol_contraction": true,
-          "above_sma200": true
         }
       ]
     },
     {
       "ticker": "XLV",
       "name": "Health Care",
-      "rss": 0.0422,
+      "rss": 0.0407,
       "rss_rank": 79,
       "rss_slope": -0.0019,
       "rss_persist": 5,
@@ -202,7 +202,7 @@
         0.0256,
         0.0254,
         0.0307,
-        0.0422
+        0.0407
       ],
       "other_count": 8,
       "leaders": [],
@@ -211,8 +211,8 @@
           "ticker": "LLY",
           "name": "LLY",
           "classification": "SETUP",
-          "pct_from_sma50": -2.0201,
-          "atr_ratio": 0.4549,
+          "pct_from_sma50": -2.1032,
+          "atr_ratio": 0.458,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -220,8 +220,8 @@
           "ticker": "ABBV",
           "name": "ABBV",
           "classification": "SETUP",
-          "pct_from_sma50": 0.9886,
-          "atr_ratio": 0.4696,
+          "pct_from_sma50": 0.8397,
+          "atr_ratio": 0.476,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -229,8 +229,8 @@
           "ticker": "ISRG",
           "name": "ISRG",
           "classification": "SETUP",
-          "pct_from_sma50": -0.8409,
-          "atr_ratio": 0.5193,
+          "pct_from_sma50": -0.2734,
+          "atr_ratio": 0.5039,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -238,8 +238,8 @@
           "ticker": "DHR",
           "name": "DHR",
           "classification": "SETUP",
-          "pct_from_sma50": 2.3711,
-          "atr_ratio": 0.5617,
+          "pct_from_sma50": 2.6721,
+          "atr_ratio": 0.5502,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -247,8 +247,8 @@
           "ticker": "ELV",
           "name": "ELV",
           "classification": "SETUP",
-          "pct_from_sma50": -2.9694,
-          "atr_ratio": 0.6125,
+          "pct_from_sma50": -2.473,
+          "atr_ratio": 0.5962,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -256,8 +256,8 @@
           "ticker": "AMGN",
           "name": "AMGN",
           "classification": "SETUP",
-          "pct_from_sma50": 1.7258,
-          "atr_ratio": 0.6342,
+          "pct_from_sma50": 1.7722,
+          "atr_ratio": 0.632,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -265,8 +265,8 @@
           "ticker": "GILD",
           "name": "GILD",
           "classification": "SETUP",
-          "pct_from_sma50": -0.9168,
-          "atr_ratio": 0.7144,
+          "pct_from_sma50": -0.9434,
+          "atr_ratio": 0.7155,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -275,7 +275,7 @@
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "rss": 0.039,
+      "rss": 0.0367,
       "rss_rank": 70,
       "rss_slope": -0.0019,
       "rss_persist": 5,
@@ -308,7 +308,7 @@
         0.0321,
         0.0403,
         0.0351,
-        0.039
+        0.0367
       ],
       "other_count": 8,
       "leaders": [],
@@ -317,8 +317,8 @@
           "ticker": "SO",
           "name": "SO",
           "classification": "SETUP",
-          "pct_from_sma50": -0.3193,
-          "atr_ratio": 0.4782,
+          "pct_from_sma50": -0.225,
+          "atr_ratio": 0.4732,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -326,8 +326,8 @@
           "ticker": "WEC",
           "name": "WEC",
           "classification": "SETUP",
-          "pct_from_sma50": 0.4202,
-          "atr_ratio": 0.4994,
+          "pct_from_sma50": 0.4329,
+          "atr_ratio": 0.4987,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -335,8 +335,8 @@
           "ticker": "DUK",
           "name": "DUK",
           "classification": "SETUP",
-          "pct_from_sma50": -0.1223,
-          "atr_ratio": 0.5106,
+          "pct_from_sma50": -0.0879,
+          "atr_ratio": 0.5086,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -344,8 +344,8 @@
           "ticker": "AWK",
           "name": "AWK",
           "classification": "SETUP",
-          "pct_from_sma50": 1.3873,
-          "atr_ratio": 0.5122,
+          "pct_from_sma50": 1.1592,
+          "atr_ratio": 0.5223,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -353,8 +353,8 @@
           "ticker": "ED",
           "name": "ED",
           "classification": "SETUP",
-          "pct_from_sma50": -0.7548,
-          "atr_ratio": 0.5194,
+          "pct_from_sma50": -0.9837,
+          "atr_ratio": 0.5316,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -362,8 +362,8 @@
           "ticker": "XEL",
           "name": "XEL",
           "classification": "SETUP",
-          "pct_from_sma50": -0.8536,
-          "atr_ratio": 0.5668,
+          "pct_from_sma50": -0.8474,
+          "atr_ratio": 0.5665,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -381,13 +381,13 @@
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "rss": 0.0323,
+      "rss": 0.0325,
       "rss_rank": 60,
       "rss_slope": -0.001,
       "rss_persist": 7,
       "trend": "positive",
       "breakout": false,
-      "map_50": 53.3333,
+      "map_50": 60.0,
       "map_200": 60.0,
       "map_band": "mid",
       "rally_flag": false,
@@ -414,26 +414,26 @@
         0.0467,
         0.0345,
         0.0379,
-        0.0323
+        0.0325
       ],
       "other_count": 10,
       "leaders": [],
       "setups": [
         {
-          "ticker": "ORLY",
-          "name": "ORLY",
+          "ticker": "MAR",
+          "name": "MAR",
           "classification": "SETUP",
-          "pct_from_sma50": -0.9706,
-          "atr_ratio": 0.5191,
+          "pct_from_sma50": -0.9361,
+          "atr_ratio": 0.5181,
           "vol_contraction": true,
           "above_sma200": true
         },
         {
-          "ticker": "MAR",
-          "name": "MAR",
+          "ticker": "ORLY",
+          "name": "ORLY",
           "classification": "SETUP",
-          "pct_from_sma50": -1.181,
-          "atr_ratio": 0.5292,
+          "pct_from_sma50": -1.0138,
+          "atr_ratio": 0.5207,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -441,17 +441,8 @@
           "ticker": "TSLA",
           "name": "TSLA",
           "classification": "SETUP",
-          "pct_from_sma50": -0.0957,
-          "atr_ratio": 0.5308,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "SBUX",
-          "name": "SBUX",
-          "classification": "SETUP",
-          "pct_from_sma50": 1.4057,
-          "atr_ratio": 0.6051,
+          "pct_from_sma50": 0.781,
+          "atr_ratio": 0.5471,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -459,8 +450,17 @@
           "ticker": "ABNB",
           "name": "ABNB",
           "classification": "SETUP",
-          "pct_from_sma50": 0.9067,
-          "atr_ratio": 0.6113,
+          "pct_from_sma50": 1.3768,
+          "atr_ratio": 0.5953,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "SBUX",
+          "name": "SBUX",
+          "classification": "SETUP",
+          "pct_from_sma50": 1.3964,
+          "atr_ratio": 0.6055,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -469,13 +469,13 @@
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "rss": 0.0275,
+      "rss": 0.0282,
       "rss_rank": 50,
       "rss_slope": -0.001,
       "rss_persist": 0,
       "trend": "positive",
       "breakout": false,
-      "map_50": 53.3333,
+      "map_50": 60.0,
       "map_200": 80.0,
       "map_band": "mid",
       "rally_flag": false,
@@ -502,7 +502,7 @@
         0.0311,
         0.0317,
         0.0261,
-        0.0275
+        0.0282
       ],
       "other_count": 12,
       "leaders": [],
@@ -511,8 +511,8 @@
           "ticker": "UNP",
           "name": "UNP",
           "classification": "SETUP",
-          "pct_from_sma50": -1.237,
-          "atr_ratio": 0.6486,
+          "pct_from_sma50": -1.1172,
+          "atr_ratio": 0.6426,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -520,8 +520,8 @@
           "ticker": "EMR",
           "name": "EMR",
           "classification": "SETUP",
-          "pct_from_sma50": -0.4064,
-          "atr_ratio": 0.7091,
+          "pct_from_sma50": 0.1482,
+          "atr_ratio": 0.6881,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -529,123 +529,8 @@
           "ticker": "CSX",
           "name": "CSX",
           "classification": "SETUP",
-          "pct_from_sma50": -1.5058,
-          "atr_ratio": 0.7403,
-          "vol_contraction": true,
-          "above_sma200": true
-        }
-      ]
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "rss": 0.026,
-      "rss_rank": 40,
-      "rss_slope": -0.0031,
-      "rss_persist": 3,
-      "trend": "positive",
-      "breakout": false,
-      "map_50": 20.0,
-      "map_200": 66.6667,
-      "map_band": "low",
-      "rally_flag": false,
-      "breadth_divergence": true,
-      "udvr": null,
-      "map_granularity_pct": 6.7,
-      "rss_sparkline": [
-        0.0831,
-        0.075,
-        0.0953,
-        0.1128,
-        0.1032,
-        0.0964,
-        0.119,
-        0.1072,
-        0.1095,
-        0.1067,
-        0.0938,
-        0.0614,
-        0.0505,
-        0.012,
-        0.0314,
-        0.0257,
-        0.0122,
-        0.0187,
-        0.0224,
-        0.026
-      ],
-      "other_count": 7,
-      "leaders": [],
-      "setups": [
-        {
-          "ticker": "MDLZ",
-          "name": "MDLZ",
-          "classification": "SETUP",
-          "pct_from_sma50": -2.8918,
-          "atr_ratio": 0.4861,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "CL",
-          "name": "CL",
-          "classification": "SETUP",
-          "pct_from_sma50": -2.3744,
-          "atr_ratio": 0.5011,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "WMT",
-          "name": "WMT",
-          "classification": "SETUP",
-          "pct_from_sma50": -1.1682,
-          "atr_ratio": 0.5012,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "PG",
-          "name": "PG",
-          "classification": "SETUP",
-          "pct_from_sma50": 2.5094,
-          "atr_ratio": 0.5157,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "KO",
-          "name": "KO",
-          "classification": "SETUP",
-          "pct_from_sma50": -1.0457,
-          "atr_ratio": 0.5425,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "KHC",
-          "name": "KHC",
-          "classification": "SETUP",
-          "pct_from_sma50": -2.0398,
-          "atr_ratio": 0.5772,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "COST",
-          "name": "COST",
-          "classification": "SETUP",
-          "pct_from_sma50": -0.4462,
-          "atr_ratio": 0.5783,
-          "vol_contraction": true,
-          "above_sma200": true
-        },
-        {
-          "ticker": "MO",
-          "name": "MO",
-          "classification": "SETUP",
-          "pct_from_sma50": 1.1941,
-          "atr_ratio": 0.6199,
+          "pct_from_sma50": -1.496,
+          "atr_ratio": 0.7398,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -654,8 +539,8 @@
     {
       "ticker": "XLF",
       "name": "Financials",
-      "rss": 0.0248,
-      "rss_rank": 30,
+      "rss": 0.0225,
+      "rss_rank": 40,
       "rss_slope": -0.0014,
       "rss_persist": 0,
       "trend": "positive",
@@ -687,7 +572,7 @@
         0.0228,
         0.0187,
         0.0182,
-        0.0248
+        0.0225
       ],
       "other_count": 11,
       "leaders": [],
@@ -696,8 +581,8 @@
           "ticker": "PGR",
           "name": "PGR",
           "classification": "SETUP",
-          "pct_from_sma50": 0.7295,
-          "atr_ratio": 0.4487,
+          "pct_from_sma50": 0.9322,
+          "atr_ratio": 0.441,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -705,8 +590,8 @@
           "ticker": "SPGI",
           "name": "SPGI",
           "classification": "SETUP",
-          "pct_from_sma50": 1.5419,
-          "atr_ratio": 0.497,
+          "pct_from_sma50": 1.8265,
+          "atr_ratio": 0.4863,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -714,8 +599,8 @@
           "ticker": "CB",
           "name": "CB",
           "classification": "SETUP",
-          "pct_from_sma50": -0.7337,
-          "atr_ratio": 0.5597,
+          "pct_from_sma50": -0.5678,
+          "atr_ratio": 0.5506,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -723,8 +608,114 @@
           "ticker": "BLK",
           "name": "BLK",
           "classification": "SETUP",
-          "pct_from_sma50": -2.4485,
-          "atr_ratio": 0.5863,
+          "pct_from_sma50": -2.2272,
+          "atr_ratio": 0.5776,
+          "vol_contraction": true,
+          "above_sma200": true
+        }
+      ]
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "rss": 0.0218,
+      "rss_rank": 30,
+      "rss_slope": -0.0032,
+      "rss_persist": 3,
+      "trend": "positive",
+      "breakout": false,
+      "map_50": 13.3333,
+      "map_200": 66.6667,
+      "map_band": "low",
+      "rally_flag": false,
+      "breadth_divergence": true,
+      "udvr": null,
+      "map_granularity_pct": 6.7,
+      "rss_sparkline": [
+        0.0831,
+        0.075,
+        0.0953,
+        0.1128,
+        0.1032,
+        0.0964,
+        0.119,
+        0.1072,
+        0.1095,
+        0.1067,
+        0.0938,
+        0.0614,
+        0.0505,
+        0.012,
+        0.0314,
+        0.0257,
+        0.0122,
+        0.0187,
+        0.0224,
+        0.0218
+      ],
+      "other_count": 8,
+      "leaders": [],
+      "setups": [
+        {
+          "ticker": "WMT",
+          "name": "WMT",
+          "classification": "SETUP",
+          "pct_from_sma50": -1.2428,
+          "atr_ratio": 0.5044,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "CL",
+          "name": "CL",
+          "classification": "SETUP",
+          "pct_from_sma50": -2.7187,
+          "atr_ratio": 0.5174,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "PG",
+          "name": "PG",
+          "classification": "SETUP",
+          "pct_from_sma50": 2.4142,
+          "atr_ratio": 0.5211,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "KO",
+          "name": "KO",
+          "classification": "SETUP",
+          "pct_from_sma50": -1.1177,
+          "atr_ratio": 0.547,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "COST",
+          "name": "COST",
+          "classification": "SETUP",
+          "pct_from_sma50": -0.2634,
+          "atr_ratio": 0.5692,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "KHC",
+          "name": "KHC",
+          "classification": "SETUP",
+          "pct_from_sma50": -2.854,
+          "atr_ratio": 0.6061,
+          "vol_contraction": true,
+          "above_sma200": true
+        },
+        {
+          "ticker": "MO",
+          "name": "MO",
+          "classification": "SETUP",
+          "pct_from_sma50": 1.0852,
+          "atr_ratio": 0.6253,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -733,17 +724,17 @@
     {
       "ticker": "XLB",
       "name": "Materials",
-      "rss": 0.0003,
+      "rss": -0.0034,
       "rss_rank": 21,
-      "rss_slope": -0.0039,
+      "rss_slope": -0.004,
       "rss_persist": 0,
-      "trend": "positive",
+      "trend": "negative",
       "breakout": false,
       "map_50": 33.3333,
       "map_200": 53.3333,
       "map_band": "low",
       "rally_flag": false,
-      "breadth_divergence": true,
+      "breadth_divergence": false,
       "udvr": null,
       "map_granularity_pct": 6.7,
       "rss_sparkline": [
@@ -766,7 +757,7 @@
         0.0009,
         -0.0019,
         -0.0004,
-        0.0003
+        -0.0034
       ],
       "other_count": 11,
       "leaders": [],
@@ -775,8 +766,8 @@
           "ticker": "SHW",
           "name": "SHW",
           "classification": "SETUP",
-          "pct_from_sma50": -2.5029,
-          "atr_ratio": 0.5255,
+          "pct_from_sma50": -2.6925,
+          "atr_ratio": 0.5319,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -784,8 +775,8 @@
           "ticker": "ECL",
           "name": "ECL",
           "classification": "SETUP",
-          "pct_from_sma50": 0.3491,
-          "atr_ratio": 0.5383,
+          "pct_from_sma50": 0.3588,
+          "atr_ratio": 0.5378,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -793,8 +784,8 @@
           "ticker": "VMC",
           "name": "VMC",
           "classification": "SETUP",
-          "pct_from_sma50": 0.9872,
-          "atr_ratio": 0.5791,
+          "pct_from_sma50": 1.0221,
+          "atr_ratio": 0.5781,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -802,8 +793,8 @@
           "ticker": "LIN",
           "name": "LIN",
           "classification": "SETUP",
-          "pct_from_sma50": -1.1999,
-          "atr_ratio": 0.6312,
+          "pct_from_sma50": -1.2706,
+          "atr_ratio": 0.6352,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -812,7 +803,7 @@
     {
       "ticker": "XLE",
       "name": "Energy",
-      "rss": -0.0123,
+      "rss": -0.0128,
       "rss_rank": 11,
       "rss_slope": -0.0012,
       "rss_persist": 0,
@@ -845,7 +836,7 @@
         -0.0218,
         -0.0079,
         -0.0112,
-        -0.0123
+        -0.0128
       ],
       "other_count": 13,
       "leaders": [],
@@ -854,8 +845,8 @@
           "ticker": "EOG",
           "name": "EOG",
           "classification": "SETUP",
-          "pct_from_sma50": -0.8943,
-          "atr_ratio": 0.7093,
+          "pct_from_sma50": -0.7609,
+          "atr_ratio": 0.7041,
           "vol_contraction": true,
           "above_sma200": true
         },
@@ -863,8 +854,8 @@
           "ticker": "COP",
           "name": "COP",
           "classification": "SETUP",
-          "pct_from_sma50": 0.4237,
-          "atr_ratio": 0.7278,
+          "pct_from_sma50": 0.2427,
+          "atr_ratio": 0.7347,
           "vol_contraction": true,
           "above_sma200": true
         }
@@ -873,7 +864,7 @@
     {
       "ticker": "XLK",
       "name": "Technology",
-      "rss": -0.0307,
+      "rss": -0.0284,
       "rss_rank": 1,
       "rss_slope": 0.0016,
       "rss_persist": 0,
@@ -906,7 +897,7 @@
         -0.0356,
         -0.0346,
         -0.0284,
-        -0.0307
+        -0.0284
       ],
       "other_count": 14,
       "leaders": [],
@@ -915,14 +906,12 @@
           "ticker": "AAPL",
           "name": "AAPL",
           "classification": "SETUP",
-          "pct_from_sma50": -1.9528,
-          "atr_ratio": 0.5751,
+          "pct_from_sma50": -1.6066,
+          "atr_ratio": 0.5603,
           "vol_contraction": true,
           "above_sma200": true
         }
       ]
     }
-  ],
-  "intraday": true,
-  "as_of_time_utc": "2026-12-30T20:06:34Z"
+  ]
 }
